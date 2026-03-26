@@ -1,0 +1,12 @@
+{
+  "moveLeft": "A",
+  "moveRight": "D",
+  "moveUp": "W",
+  "moveDown": "S",
+  "interact": "E",
+  "inventory": "I",
+  "dodge": "Q",
+  "heal": "H",
+  "worldMap": "M",
+  "pause": "ESC"
+}
